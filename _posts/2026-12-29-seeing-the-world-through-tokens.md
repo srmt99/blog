@@ -27,9 +27,7 @@ The second problem is that a machine shouldn't have to think in our language. Wh
 
 Language also forces the machine to think the way we do. It's stuck with how we work and how we reason about the world, all the way down to the thinking process itself. Even if we could replicate our own mind exactly inside a computer, why would we? If we're able to do that, we should instead let the machine figure out its own way of thinking and perceiving the world, and let it decide what kind of sensors it wants to invent for that.
 
-My main point is that a machine that can actually discover knowledge and understand the world won't see or reason about it like we do. It should be a completely different thing, one we don't even know yet, so it's better to leave it raw.
-
-A neural network on its own is kind of close to that raw thing, but LLMs bottleneck it with tokens. We don't know exactly what happens inside a network. Some connections and weights trigger, some numbers add up, something happens, and the output makes sense. An LLM outputs a token, and that token becomes the path the reasoning has to go through.
+My main point is that a machine that can discover knowledge and understand the world won't see or reason about it like we do. It should be a completely different thing, one we don't even know yet, so it's better to leave it raw.
 
 I think the best use of an LLM is as the thing a machine uses to talk to humans, and nothing more. The ultimate artificial intelligence, to me, thinks independently, and only when it wants to communicate with a person does it use an LLM. That's its physical language for talking to us. Other than that, it shouldn't have anything to do with how humans think or reason.
 
