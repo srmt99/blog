@@ -1,8 +1,8 @@
 ---
 layout: post
-title: You can't know the world via tokens
+title: Seeing the world through tokens
 description: LLMs only see the world through our language, a lossy, secondhand proxy, and a machine that can really discover knowledge shouldn't have to think like us at all.
-permalink: /you-cant-know-the-world-via-tokens/
+permalink: /seeing-the-world-through-tokens/
 ---
 
 Ever since LLMs hit the industry in early 2023, I've had this idea in the back of my mind that when they show reasoning, they're really mimicking it. They're interpolating from the projection of human thought into language. What's interesting is how well that works. You take the way humans think, put it into words, write down absurd amounts of it until you have a ginormous corpus full of relations between words and tokens, and then you train a next-word predictor on it. Turns out a lot of the underlying logic and reasoning transfers too. That wasn't obvious, at least not to me and probably not to most people, and I think it's a fascinating discovery.
