@@ -556,7 +556,7 @@ li { margin-bottom: 6px; }
 }
 
 /* Thoughts */
-.page-head { padding: 104px 0 8px; }
+.page-head { padding: 124px 0 8px; }
 .page-head p { color: var(--muted); max-width: 680px; }
 
 .post-list { display: grid; gap: 18px; margin-top: 24px; }
