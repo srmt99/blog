@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Why LLMs are not the best way to discover knowledge
-description: LLMs only see the world through our language — a lossy, secondhand proxy — and a machine that can really discover knowledge shouldn't have to think like us at all.
+description: LLMs only see the world through our language, a lossy, secondhand proxy, and a machine that can really discover knowledge shouldn't have to think like us at all.
 permalink: /why-llms-are-not-the-best-way-to-discover-knowledge/
 ---
 
