@@ -583,7 +583,6 @@ li { margin-bottom: 6px; }
 .read-more { font-weight: 600; text-decoration: none; }
 
 .prose {
-  max-width: 800px;
   padding: 88px 0 8px;
 }
 
