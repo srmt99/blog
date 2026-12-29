@@ -583,9 +583,11 @@ li { margin-bottom: 6px; }
 .read-more { font-weight: 600; text-decoration: none; }
 
 .prose {
-  max-width: 720px;
+  max-width: 800px;
   padding: 88px 0 8px;
 }
+
+.prose p { text-align: justify; }
 
 .prose h1 { font-size: 2.1rem; }
 .prose img { max-width: 100%; height: auto; border-radius: 12px; }
